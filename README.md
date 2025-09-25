@@ -88,5 +88,4 @@ This project is licensed under the MIT License.
 ## 📧 Contact
 
 **Aayush Kumar Singh**
-🔗 [GitHub Profile](https://github.com/Aayush9-spec)
 ** [LinkedIn Profile](www.linkedin.com/in/aayush-kumar-singh-929981236)
